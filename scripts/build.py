@@ -3,7 +3,7 @@
 Preview mode (the default) marks every page noindex; production mode is the published site.
 The company name, contact and pay come only from content/site.json, so a rename is one edit and one build.
 """
-import argparse, html, json, re, shutil, subprocess, tempfile
+import argparse, datetime, html, json, re, shutil, subprocess, tempfile
 from pathlib import Path
 from urllib.parse import quote
 
@@ -38,7 +38,7 @@ def load(path):
     page = dict(line.split(': ', 1) for line in head.strip().splitlines())
     rel = path.relative_to(CONTENT).with_suffix('').as_posix()
     page['url'] = '/404.html' if rel == '404' else '/' if rel == 'index' else '/' + rel.removesuffix('/index').removesuffix('index') + '/'
-    page['source'], page['body'] = rel, body
+    page['source'], page['body'], page['source_path'] = rel, body, path
     for key in ('title', 'description', 'hero_title', 'hero_text'):
         if key in page:
             page[key] = fill(page[key], page)
@@ -214,6 +214,47 @@ def wordmark():
 MENU_ICON = '<span class="menu-lines" aria-hidden="true"></span><span class="visually-hidden">Menu</span>'
 
 
+def organization_schema():
+    place_parts = [part.strip() for part in C['place'].split(',')]
+    address = {'@type': 'PostalAddress', 'addressCountry': 'US'}
+    if place_parts:
+        address['addressLocality'] = place_parts[0]
+    if len(place_parts) > 1:
+        address['addressRegion'] = place_parts[1]
+    org = {
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        '@id': C['url'] + '/#organization',
+        'name': C['name'],
+        'url': C['url'] + '/',
+        'description': f'{C["name"]} is looking to buy its first independent electrical testing or repair shop in the United States.',
+        'email': C['contact_email'],
+        'address': address,
+        'areaServed': C.get('area_served', 'United States'),
+        'contactPoint': {
+            '@type': 'ContactPoint',
+            'contactType': 'inquiries',
+            'email': C['contact_email'],
+            'url': C['url'] + '/contact/',
+        },
+    }
+    if C.get('knows_about'):
+        org['knowsAbout'] = C['knows_about']
+    if C.get('same_as'):
+        org['sameAs'] = C['same_as']
+    return org
+
+
+def lastmod_for(path):
+    res = subprocess.run(
+        ['git', '-C', str(ROOT), 'log', '-1', '--format=%cs', '--', str(path.relative_to(ROOT))],
+        capture_output=True, text=True, check=False,
+    )
+    if res.returncode == 0 and res.stdout.strip():
+        return res.stdout.strip()
+    return datetime.datetime.fromtimestamp(path.stat().st_mtime, datetime.timezone.utc).strftime('%Y-%m-%d')
+
+
 def page(p, body):
     """The shared shell: head, photographic hero with header, the page body and the footer."""
     path, title, description = p['url'], p['title'], p['description']
@@ -221,8 +262,13 @@ def page(p, body):
     robots = 'noindex,follow' if args.mode == 'preview' or p.get('noindex') else 'index,follow'
     canonical = C['url'] + path
     social = C['url'] + '/assets/img/social.png?v=2'
-    schema = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': C['name'], 'url': C['url'] + '/'},
-              {'@context': 'https://schema.org', '@type': 'WebPage', 'name': full_title, 'description': description, 'url': canonical, 'inLanguage': 'en'}]
+    site_id = C['url'] + '/#website'
+    org_id = C['url'] + '/#organization'
+    schema = [
+        organization_schema(),
+        {'@context': 'https://schema.org', '@type': 'WebSite', '@id': site_id, 'name': C['name'], 'url': C['url'] + '/', 'publisher': {'@id': org_id}},
+        {'@context': 'https://schema.org', '@type': 'WebPage', 'name': full_title, 'description': description, 'url': canonical, 'inLanguage': 'en', 'isPartOf': {'@id': site_id}, 'about': {'@id': org_id}},
+    ]
     image = p.get('image', 'power')
     caption = f'<p class="hero-caption">{e(C["photos"][image])}</p>'
     hero_text = f'<p class="hero-text">{inline(p["hero_text"])}</p>' if p.get('hero_text') else ''
@@ -301,9 +347,27 @@ if __name__ == '__main__':
         target = ROOT / old.lstrip('/') / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(redirect(new), encoding='utf-8')
-    urls = sorted(p['url'] for p in pages if not p.get('noindex'))
-    (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{C["url"]}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
-    (ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\n' + (f'Sitemap: {C["url"]}/sitemap.xml\n' if args.mode == 'production' else '# Preview pages carry noindex.\n'), encoding='utf-8')
+    indexable = sorted((p for p in pages if not p.get('noindex')), key=lambda p: p['url'])
+    (ROOT / 'sitemap.xml').write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + ''.join(f'<url><loc>{C["url"]}{p["url"]}</loc><lastmod>{lastmod_for(p["source_path"])}</lastmod></url>\n' for p in indexable)
+        + '</urlset>\n',
+        encoding='utf-8',
+    )
+    if args.mode == 'production':
+        robots_txt = (
+            'User-agent: *\nAllow: /\n\n'
+            'User-agent: OAI-SearchBot\nAllow: /\n\n'
+            'User-agent: ChatGPT-User\nAllow: /\n\n'
+            'User-agent: Claude-SearchBot\nAllow: /\n\n'
+            'User-agent: Claude-User\nAllow: /\n\n'
+            'User-agent: PerplexityBot\nAllow: /\n\n'
+            'User-agent: Perplexity-User\nAllow: /\n\n'
+            f'Sitemap: {C["url"]}/sitemap.xml\n'
+        )
+    else:
+        robots_txt = 'User-agent: *\nAllow: /\n# Preview pages carry noindex.\n'
+    (ROOT / 'robots.txt').write_text(robots_txt, encoding='utf-8')
     if not args.no_images:
         render_images()
     print(f'Built {len(pages)} pages in {args.mode} mode.')
