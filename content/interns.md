@@ -1,65 +1,102 @@
-title: Internships
-description: Four paid internships in Davis covering shop outreach, acquisitions research, power equipment and AI automation.
-hero_title: Internships
+title: Open roles
+description: Paid roles in Davis and Northern California across deal operations, power systems diligence, and applied engineering, with a path into shop leadership.
+hero_title: Open roles
+hero_text: Paid work here in {{city}} and Northern California now, with a real path into operating or technical leadership once we buy a shop.
 image: power
 hero: short
 hero_apply: Apply now | #apply
 ---
 !links
-- Business Development | #business-development
-- Acquisitions Analyst | #acquisitions-analyst
-- Engineering, Power Equipment | #engineering
-- AI Automation | #ai-automation
+- Deal Operations | #deal-operations
+- Power Systems | #power-systems
+- Applied Systems | #applied-systems
+- Open / Generalist | #open-role
 
-!lead We are currently hiring interns to help find and evaluate independent electrical testing and repair shops in California.
+!lead Our own software handles routine sourcing and desk research. We hire capable people here in {{city}} and Northern California for the work software still cannot do: meeting shop owners face to face, inspecting electrical test bays, and shipping internal tools, with a direct path into operating or technical leadership once we own a shop.
 
-## Pay and schedule
+## Pay and how we work
 
-- {{intern_pay}} for Business Development, Acquisitions Analyst and Engineering. {{builder_pay}} for AI Automation.
-- 10 to 15 hours a week, with more hours from December 12 to January 3.
-- Based in Davis. Most work is remote, with some in-person work at Northern California shops.
-- After a 20-minute interview, selected applicants complete a paid three-hour trial.
-- U.S. work authorization required.
+- **Pay:** {{intern_pay}} for Deal Operations; {{builder_pay}} for Power Systems and Applied Systems. Higher rates are open if you bring direct field, transaction, or production software experience.
+- **Location:** Based in {{city}}, with regular visits to independent shops across Northern California and occasional trips elsewhere in the United States.
+- **Hours:** 10 to 20 hours a week around UC Davis classes or part-time commitments, with room for heavier hours over breaks or a full-time setup for the right fit.
+- **Growth path:** Strong work during the search leads directly into full-time shop operations, technical management, or software leadership after close.
+- **Hiring steps:** A 20-minute call, followed by a paid three-hour work trial on a sanitized problem. U.S. work authorization is required; we cannot offer visa sponsorship right now.
 
-## Business Development Intern {#business-development}
+## Deal Operations & Owner Outreach {#deal-operations}
 
-Research individual shops and draft a letter about each one for review and signature. Deliver letters in the Sacramento area, Stockton, Modesto and the Bay Area. Call only when asked, to identify the right contact or arrange a time. Schedule and confirm owner conversations and visits.
+!meta
+- Pay | {{intern_pay}}
+- Base | {{city}} and Northern California
+- Track | Shop operations and general management
 
-Before each meeting, write a one-page brief on the owner, the shop’s services and the question to ask. Update the contact record the same day.
+Software can pull contractor licenses and public bids, yet it cannot walk into a shop yard, earn an owner's trust, or see how a crew actually runs. You work directly on owner outreach and commercial diligence across Sacramento, Stockton, Modesto, the Bay Area, and the Central Valley.
 
-You need a car and a driver’s license for local visits. Customer-facing experience, clear handwriting and the ability to check AI-assisted research against sources are useful.
+### What you own
 
-[form] [Apply](#apply)
+- Researching individual electrical testing and repair shops, drafting clear letters for review, and delivering them in person across Northern California; you call owners only when explicitly asked, to find the right contact or confirm a meeting time
+- Running commercial diligence on active conversations, checking customer concentration, repeat maintenance work, pricing, backlog, and crew retention
+- Writing sharp one-page briefs before owner meetings, logging notes the same day, and flagging real risks early so we focus on businesses worth buying
 
-## Acquisitions Analyst Intern {#acquisitions-analyst}
+### What helps
 
-Identify independent shops using the NETA and EASA directories, California contractor licenses and company filings. Record each shop’s ownership, services, crew size and certifications. Link each fact to a source and flag information you cannot verify.
+You need a car and a valid driver's license for regional shop visits, comfort talking directly with industrial business owners, and sound commercial judgment. Do well here and the role leads into general management and daily shop operations after close.
 
-Use utility and municipal bid awards and purchase orders to identify customers. Request public records when needed. Flag shops listed for sale and recommend ten shops each week for closer review.
+[form] [Apply for Deal Operations](#apply)
 
-In the first two weeks, build a Northern California shop list, write ten shop profiles and summarize three purchasing records. The role involves spreadsheet research and concise writing. Coursework in economics, accounting or statistics is useful.
+## Power Systems & Field Diligence {#power-systems}
 
-[form] [Apply](#apply)
+!meta
+- Pay | {{builder_pay}}
+- Base | {{city}} and Northern California
+- Track | Technical operations lead
 
-## Engineering Intern, Power Equipment {#engineering}
+Judging an electrical testing or repair shop comes down to whether its technicians, instruments, and procedures hold up under field conditions. You join on-site walkthroughs and help us separate what a crew actually executes on the floor from what sits on a brochure.
 
-Read sample test reports, equipment specifications and bid requirements. Explain what measurements such as insulation resistance, transformer turns ratio and breaker contact resistance tell a customer. Use ANSI/NETA ATS for acceptance testing and ANSI/NETA MTS for maintenance testing as references.
+### What you own
 
-For each shop, identify the equipment it tests, the instruments and qualifications it lists, and the work it sends elsewhere. Prepare technical questions for owner calls and take notes on shop visits.
+- Joining shop walkthroughs to evaluate transformers, switchgear, circuit breakers, protective relays, motors, and generators firsthand
+- Working alongside operators to review real test reports (insulation resistance, turns ratio, breaker contact resistance), calibration records, ANSI/NETA ATS and MTS procedures, and technician certifications
+- Picking up on subcontracted work, test gaps, and instrument upgrades that let a shop take on higher-margin jobs after close
 
-The first assignments are a guide to ten common tests, capability summaries for five shops and questions for December visits. Coursework in circuits, electric machines or power systems will help.
+### What helps
 
-[form] [Apply](#apply)
+Hands-on lab, utility, substation, relay, or industrial maintenance experience counts far more than coursework alone. Strong work here grows toward technical operations leadership as we buy and run shops.
 
-## AI Automation Intern {#ai-automation}
+[form] [Apply for Power Systems](#apply)
 
-Write Python or JavaScript tools to collect shop directory entries and extract fields from public bids and purchase orders. Keep a source link with each record. Compare a sample of extracted fields with the originals and report how often they disagree.
+## Applied Systems & Sourcing Engineer {#applied-systems}
 
-In the first two weeks, build collectors for two public directories, measure errors on one set of purchasing documents and document how another intern can run the tools.
+!meta
+- Pay | {{builder_pay}}
+- Base | {{city}} or hybrid Northern California
+- Track | Lead systems and software engineer
 
-Bring an example of a tool you built with Claude Code, Codex or Cursor and a task you divided among several AI agents. Be ready to explain how you checked their results.
+A small deal and operating team moves faster when sourcing, underwriting, and shop administration run on clean internal software. You build and maintain the tools that speed up acquisitions now and shop operations after close.
 
-[form] [Apply](#apply)
+### What you own
+
+- Building sourcing and CRM pipelines from public bids, utility awards, contractor licenses, and NETA or EASA directories, keeping hard source links on every record
+- Shipping underwriting tools that turn messy financials, job logs, and purchase orders into clear, auditable analysis
+- Building post-closing operational tools for field crews: scheduling, quoting, test-report workflows, and job tracking
+
+### What helps
+
+Bring production Python, TypeScript, or SQL skills, experience splitting a real build across multiple AI coding agents, and the discipline to check outputs against primary records to catch subtle mistakes. Care more about saving real hours than writing clever code, and you can lead software and internal systems as we grow.
+
+[form] [Apply for Applied Systems](#apply)
+
+## Open / Generalist {#open-role}
+
+!meta
+- Pay | Scope-dependent
+- Base | {{city}} or Northern California
+- Track | Operations, finance, or technical
+
+Have another angle? Tell us which bottleneck you would break.
+
+Maybe you ran a field service branch, handled industrial quoting or shop accounting, built an unusual deal-sourcing edge, or solved operational problems outside those three tracks. Send a direct note on what you would own and why it matters.
+
+[form] [Pitch your angle](#apply)
 
 [form] ## Apply {#apply}
 
@@ -69,24 +106,23 @@ Bring an example of a tool you built with Claude Code, Codex or Cursor and a tas
 = redirect | {{url}}/interns/thanks/
 - name | Name | text
 - email | Email | email
-- davis | Are you a student at UC Davis? | radio: Yes; No
 - phone | Phone (optional) | tel | optional
-- role | What role are you applying for? | select: Choose a role =; Business Development; Acquisitions Analyst; Engineering, Power Equipment; AI Automation; Not sure yet
-- school | School, major and year, or where you work now | text
-- referred | Were you referred by anyone? If so, who? (optional) | text | optional
-- built | What have you built? Describe it, and include a link if there is one | textarea 4
-- resume | A link to your resume or LinkedIn page | text
-- ai | How do you use AI? Your setup, one thing you made with it, and how you checked it | textarea 4
-- impressive | The most impressive thing you have built or done | textarea 3
-- why | Why do you want to help keep electrical equipment in service? Three or four sentences, written without AI | textarea 4
-- hours | Hours a week you can give now, and from December 12 to January 3 | text
-- authorized | Are you authorized to work in the United States? | radio: Yes; No
-- car | I have a car and a driver's licence (needed for Business Development) | checkbox | optional
+- role | Role | select: Choose a role =; Deal Operations & Owner Outreach; Power Systems & Field Diligence; Applied Systems & Sourcing Engineer; Open / Generalist
+- background | Current role, or school, major and year | text
+- davis | Are you a student at UC Davis? | radio: Yes; No
+- resume | LinkedIn, GitHub, portfolio or resume link | text
+- owned | What have you built, sold or run from start to finish? Include links or concrete results | textarea 4
+- ai | How do you use AI and software tools in real work, including multi-agent workflows, and how do you catch mistakes? | textarea 3
+- note | What problem would you take on first, or anything else we should know? (optional) | textarea 3 | optional
+- hours | Weekly hours available and target start date | text
+- referred | Referred by someone? (optional) | text | optional
+- authorized | Authorized to work in the United States without visa sponsorship? | radio: Yes; No
+- car | I have a car and a valid driver's license (needed for Deal Operations shop visits) | checkbox | optional
 
-!small Questions? Email [{{contact_email}}](mailto:{{contact_email}}).
+!small Questions before applying? Email [{{contact_email}}](mailto:{{contact_email}}).
 
 [no-form] ## How to apply {#apply}
 
-Email [{{contact_email}}](mailto:{{contact_email}}) with the role in the subject line. Include a project link, a resume or LinkedIn page, and a short example of how you use AI and check its output. In three or four sentences of your own, tell us why you want to help keep electrical equipment in service.
+Email [{{contact_email}}](mailto:{{contact_email}}) with the role in the subject line. Include a LinkedIn, GitHub, or resume link, one example of something you built or ran from start to finish, a short note on how you split work across AI tools and verify results against sources, and your weekly hours.
 
-!apply Internship - Your name
+!apply Application - Your name

@@ -40,17 +40,17 @@
   },
   "social_photo": "valley",
   "redirects": {
-    "/careers/business-development/": "/interns/#business-development",
-    "/careers/acquisitions-analyst/": "/interns/#acquisitions-analyst",
-    "/careers/engineering-intern/": "/interns/#engineering",
-    "/careers/ai-automation/": "/interns/#ai-automation",
-    "/careers/operating-partner/": "/interns/",
-    "/careers/technical-advisor/": "/interns/"
+    "/careers/business-development/": "/interns/#deal-operations",
+    "/careers/acquisitions-analyst/": "/interns/#deal-operations",
+    "/careers/engineering-intern/": "/interns/#power-systems",
+    "/careers/ai-automation/": "/interns/#applied-systems",
+    "/careers/operating-partner/": "/interns/#open-role",
+    "/careers/technical-advisor/": "/interns/#power-systems"
   },
   "subnav": {
     "/careers/": [
       [
-        "Interns",
+        "Open roles",
         "/interns/"
       ]
     ]
@@ -61,7 +61,7 @@
       "/contact/"
     ],
     [
-      "Interns",
+      "Open roles",
       "/interns/"
     ],
     [

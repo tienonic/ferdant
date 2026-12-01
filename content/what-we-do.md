@@ -1,19 +1,27 @@
 title: What we do
-description: Equipment, services and customer relationships we look for in an independent electrical shop.
+description: The electrical testing, switchgear, transformer, relay, and motor repair work {{name}} looks for in an independent shop.
 hero_title: What we look for
-hero_text: We are looking for an owner-run shop to buy and operate over the long term.
+hero_text: An owner-run electrical testing or repair shop to buy and operate ourselves long term.
 image: power
 ---
 ## Equipment and services
 
-- Acceptance testing before power equipment enters service and maintenance testing once it is in use
-- Transformer testing and repair
-- Switchgear maintenance and circuit breaker testing
-- Protective relay testing and calibration
-- Motor rewinding and generator repair
+- Acceptance testing (ANSI/NETA ATS) before electrical equipment enters service and scheduled maintenance testing (ANSI/NETA MTS) once it is energized
+- Transformer testing, oil sampling, diagnostics, and shop repair
+- Switchgear maintenance, circuit breaker overhaul, and retrofits
+- Protective relay testing, programming, and calibration
+- Industrial motor rewinding, dynamic balancing, and generator repair
 
-## What we ask about
+## What makes a strong shop
 
-Which jobs bring customers back? Which tests can the crew perform with its own instruments? What work goes to another shop? We look at service records and ask who schedules outages, supervises fieldwork and signs test reports.
+We look for shops where repeat customers come back year after year for planned outages, compliance testing, and emergency repairs across municipal utilities, water districts, hospitals, factories, and commercial plants.
+
+In diligence we look at how jobs actually run on the floor: which tests the crew runs with its own instruments, what gets sent out to other shops, who schedules outages and supervises fieldwork, and how test reports get reviewed and signed.
+
+## After a purchase
+
+Our goal is to buy one strong shop first and work inside it every day. Keeping experienced technicians, holding a strict quality bar, and investing in test instruments and scheduling tools matter far more than financial engineering.
 
 [Information for shop owners](/owners/)
+
+[Open roles in Davis](/interns/)

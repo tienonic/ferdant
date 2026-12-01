@@ -4,11 +4,11 @@ Read this before changing the interface. It replaces the November 10 location-fi
 
 ## November 25: the holding company site
 
-The site describes the search for a first electrical testing or repair shop and lists paid internships. It keeps the Ferdant manner and borrows one idea: a photographic hero.
+The site describes the search for a first electrical testing or repair shop and lists paid roles across deal operations, power systems diligence, and applied engineering. It keeps the Ferdant manner and uses a restrained photographic hero.
 
 ### Hero
 
-Every page opens with a photograph of a named place near Davis, shown in greyscale under a light pine-green tint so the place stays visible, with a soft dark gradient behind the text. The home page shows the Sutter Buttes above a valley orchard; the other pages show Englebright Dam on the Yuba River. A small caption names the place in the bottom corner. The wordmark and navigation sit in white over the photograph, then the page title in large white Newsreader and a short Newsreader statement beneath. The home hero fills most of the first screen; inner pages are shorter. Nothing moves: the text is visible at first paint.
+Every page opens with a photograph of a named place near Davis, shown in greyscale under a light pine-green tint so the place stays visible, with a soft dark gradient behind the text. The home page shows the Sutter Buttes above a valley orchard; the other pages show Englebright Dam on the Yuba River. A small caption names the place in the bottom corner. The wordmark and navigation sit in white over the photograph, then the page title in large white Newsreader and a short Newsreader statement beneath. The home hero fills most of the first screen while keeping the paper ground visible at the fold; inner pages are shorter. Nothing moves: the text is visible at first paint.
 
 ### Type and colour
 
@@ -18,15 +18,15 @@ The wordmark is lowercase `ferdant.` in Newsreader: white over the hero, ink wit
 | --- | --- |
 | Paper | `#FBFCFA` |
 | Ink | `#14202B` |
-| Muted ink | `#5D666C` |
-| Hairline | Ink at 14% opacity |
+| Muted ink | `#525C62` |
+| Hairline | Ink at 13% opacity |
 | Accent (links, button, tint) | Pine `#1F4A33` |
 
-Pine is the only accent. Below the hero: paper ground, space and hairlines, square or 2px corners, underlined text links with an arrow. No card grids, pills, shadows, selects or other gradients. One filled button on the site: the email button under How to apply on the internships page. There is no JavaScript.
+Pine is the only accent. Below the hero: paper ground, generous whitespace and hairlines, square or 2px corners, underlined text links without arrows. No card grids, pills, shadows, or extra gradients. The one native `<select>` on the site is the role picker on the Web3Forms application form at `/interns/#apply`. Filled buttons stay minimal: the hero apply button and form submit button on `/interns/`. There is no JavaScript.
 
 ### Sections
 
-On wide screens a section's heading sits in the left column and its text in the right, with a hairline between sections. On phones they stack. Lists are rows divided by hairlines. The home and internships pages start with a row of plain links under the hero. All four internships are on one page, `/interns/`, each with its own anchor, so one link can be posted; the old careers addresses redirect there.
+On wide screens a section's heading (and optional hairline-divided `!meta` rows for role pay, base, and growth track) sits in the left column and its text in the right, with a hairline between sections. On phones they stack in natural reading order. Lists are rows divided by hairlines. The home and roles pages start with a row of plain links under the hero. All open roles live on one page, `/interns/`, each with its own anchor (`#deal-operations`, `#power-systems`, `#applied-systems`, `#open-role`), so one link can be shared; old `/careers/*` addresses redirect there.
 
 ### California
 

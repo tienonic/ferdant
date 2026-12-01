@@ -1,11 +1,13 @@
 title: Privacy
-description: How {{name}} handles emails and internship applications.
+description: How {{name}} handles emails and role applications.
 hero_title: Privacy
 image: power
 hero: short
 ---
 !close
 
-The site uses no cookies, analytics or advertising. We keep contact emails so we can reply and keep your correspondence private.
+Our site runs no cookies, third-party analytics, or ad trackers.
 
-[form] Web3Forms delivers internship applications to us by email. We use the information to review applications and keep it private.
+Emails sent to [{{contact_email}}](mailto:{{contact_email}}) stay confidential and are used only to reply to your note.
+
+[form] Applications sent on the roles page arrive by email through Web3Forms and are used only for hiring review.

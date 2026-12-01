@@ -9,7 +9,7 @@ CONFIG = json.loads((ROOT / 'content/site.json').read_text(encoding='utf-8'))
 BANNED = re.compile(r'\bfounders?\b|nicholas|melnichenko|philip|\bphil\b|gary|china|project 42|investor|ucdavis|fieldworks|aggiebillhelp|community|communities|\bthis\b|\bdecades\b|new company', re.I)
 PHONE = re.compile(r'\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b')
 REQUIRED = ['index.html', 'what-we-do/index.html', 'owners/index.html', 'interns/index.html', 'careers/index.html', 'contact/index.html', 'privacy/index.html', 'interns/thanks/index.html', '404.html']
-ANCHORS = {'interns/index.html': ['business-development', 'acquisitions-analyst', 'engineering', 'ai-automation', 'apply']}
+ANCHORS = {'interns/index.html': ['deal-operations', 'power-systems', 'applied-systems', 'open-role', 'apply']}
 NOINDEX = ['interns/thanks/index.html', '404.html']
 FORM_PAGE = 'interns/index.html'
 FORM_HIDDEN = {'subject': 'Internship application', 'from_name': CONFIG['name'] + ' interns page', 'redirect': CONFIG['url'] + '/interns/thanks/'}

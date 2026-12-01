@@ -48,6 +48,7 @@ def load(path):
 def inline(text):
     out = e(text)
     out = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', out)
+    out = re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'<em>\1</em>', out)
     return re.sub(r'\[(.+?)\]\((.+?)\)', r'<a href="\2">\1</a>', out)
 
 
@@ -78,6 +79,14 @@ def california():
 def links(items):
     rows = ''.join(f'<li><a href="{e(href)}">{e(label)}</a></li>' for label, href in (i.removeprefix('- ').split(' | ') for i in items))
     return f'<ul class="links">{rows}</ul>'
+
+
+def meta_list(items):
+    rows = ''
+    for item in items:
+        key, val = item.removeprefix('- ').split(' | ', 1)
+        rows += f'<div><dt>{e(key.strip())}</dt><dd>{inline(val.strip())}</dd></div>'
+    return f'<dl class="role-meta">{rows}</dl>'
 
 
 def apply_button(subject):
@@ -124,7 +133,7 @@ def render(body, page):
     sections, skipping = [], False
 
     def open_section(heading=None):
-        sections.append({'heading': heading, 'body': [], 'aside': [], 'id': None, 'kind': ''})
+        sections.append({'heading': heading, 'meta': [], 'body': [], 'aside': [], 'id': None, 'kind': ''})
 
     for block in re.split(r'\n\s*\n', fill(body, page).strip()):
         block = block.strip()
@@ -161,6 +170,8 @@ def render(body, page):
                 open_section()
             if word == 'map':
                 sections[-1]['aside'].append(f'<figure class="map">{california()}</figure>')
+            elif word == 'meta':
+                sections[-1]['meta'].append(meta_list(rest.splitlines()))
             elif word == 'small':
                 sections[-1]['body'].append(f'<p class="small">{inline(arg)}</p>')
             elif word == 'apply':
@@ -189,10 +200,12 @@ def render(body, page):
 
 def section_html(s):
     heading = f'<h2>{e(s["heading"])}</h2>' if s['heading'] else ''
+    meta = ''.join(s['meta'])
+    head = f'<div class="sec-head">{heading}{meta}</div>' if (heading or meta) else ''
     aside = f'<div class="sec-aside">{"".join(s["aside"])}</div>' if s['aside'] else ''
-    cls = ' '.join(filter(None, ['sec', 'sec-plain' if not s['heading'] else '', 'sec-with-aside' if s['aside'] else '', s['kind']]))
+    cls = ' '.join(filter(None, ['sec', 'sec-plain' if not head else '', 'sec-with-aside' if s['aside'] else '', s['kind']]))
     anchor = f' id="{s["id"]}"' if s['id'] else ''
-    return f'<section class="{cls}"{anchor}><div class="wrap sec-grid">{heading}<div class="sec-body">{"".join(s["body"])}</div>{aside}</div></section>'
+    return f'<section class="{cls}"{anchor}><div class="wrap sec-grid">{head}<div class="sec-body">{"".join(s["body"])}</div>{aside}</div></section>'
 
 
 def nav_links(current, with_sub=False):
