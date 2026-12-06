@@ -240,7 +240,7 @@ def organization_schema():
         '@id': C['url'] + '/#organization',
         'name': C['name'],
         'url': C['url'] + '/',
-        'description': f'{C["name"]} is looking to buy its first independent electrical testing or repair shop in the United States.',
+        'description': C.get('description', f'{C["name"]} is looking to buy and operate an independent industrial business in the United States.'),
         'email': C['contact_email'],
         'address': address,
         'areaServed': C.get('area_served', 'United States'),
@@ -274,7 +274,7 @@ def page(p, body):
     full_title = title if path == '/' else f'{title} · {C["name"]}'
     robots = 'noindex,follow' if args.mode == 'preview' or p.get('noindex') else 'index,follow'
     canonical = C['url'] + path
-    social = C['url'] + '/assets/img/social.png?v=2'
+    social = C['url'] + '/assets/img/social.png?v=3'
     site_id = C['url'] + '/#website'
     org_id = C['url'] + '/#organization'
     schema = [
