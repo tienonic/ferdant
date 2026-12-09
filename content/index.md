@@ -1,7 +1,7 @@
 title: {{name}} · {{tagline}}
-description: {{name}} is looking to buy and operate an established, independent U.S. industrial business across specialty valves, process controls, calibration labs, independent electrical testing, and compliance services.
+description: {{name}} is looking to buy and operate an established, independent U.S. business across vertical B2B software, regulatory data platforms, specialty valves, process controls, calibration labs, independent electrical testing, and compliance services.
 hero_title: {{tagline}}
-hero_text: {{name}} is looking to buy and operate an established, independent U.S. industrial business for the long term.
+hero_text: {{name}} is looking to buy and operate an established, independent U.S. software or industrial business for the long term.
 image: valley
 hero: full
 ---
@@ -14,13 +14,13 @@ hero: full
 
 !map
 
-We are looking to buy and operate established, independent industrial businesses in the United States. We focus on companies with recurring demand, real technical standards, and steady cash flow: specialty industrial valves, process controls and sensors, ISO 17025 calibration labs, independent electrical testing firms, and recurring compliance services for utilities, plants, hospitals, and commercial operators.
+We are looking to buy and operate established, independent businesses in the United States with recurring demand, real technical or regulatory standards, and steady cash flow. Our search spans entrenched vertical B2B software, regulatory data and accredited continuing-education platforms, specialty industrial valves, process controls and sensors, ISO 17025 calibration labs, independent electrical testing firms, and recurring compliance services.
 
-Based in {{place}}, we focus first on California and Texas and travel nationwide to meet owners face to face.
+Based in {{place}}, we focus first on California and Texas for physical operations and look nationwide for durable software and industrial businesses.
 
 ## How we think about ownership
 
-A durable industrial business runs on reputation, skilled technicians and engineers, and customers who come back when critical equipment or compliance cannot fail. When we buy a company, we keep its name, its people, and its customer relationships intact while putting our own energy into daily operations and long-term growth.
+A durable business runs on reputation, skilled engineers and technicians, and customers who stay year after year because critical software, equipment, or compliance cannot fail. When we buy a company, we keep its name, its people, and its customer relationships intact while putting our own energy into daily operations, software modernization, and long-term growth.
 
 [Information for business owners](/owners/)
 
@@ -28,6 +28,6 @@ A durable industrial business runs on reputation, skilled technicians and engine
 
 ## Working with us
 
-Our own software handles routine sourcing and desk research. We hire a small crew in {{city}} and Northern California for owner outreach, technical diligence, and internal software, with a direct path into full-time operating or technical leadership after close.
+Our own software handles routine sourcing and desk research. We hire a small crew in {{city}} and Northern California for owner outreach, technical and software diligence, and internal systems, with a direct path into full-time operating or engineering leadership after close.
 
 [See open roles](/interns/)
