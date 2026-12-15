@@ -1,29 +1,29 @@
 title: What we do
-description: The vertical B2B software, regulatory data, specialty industrial valve, process instrumentation, calibration lab, independent electrical testing, and compliance businesses {{name}} looks to buy and operate.
+description: Acquisition criteria for {{name}}: independent electrical testing, calibration labs, recurring commercial compliance services, and vertical B2B software.
 hero_title: What we look for
-hero_text: An established, owner-run U.S. software or industrial business to buy and operate ourselves long term.
+hero_text: One established, independent U.S. business with repeat demand and capable staff to own and operate long term.
 image: power
 ---
 ## Sectors and work
 
-- Vertical B2B software: entrenched, mission-critical systems of record for utilities, compliance tracking, laboratories, healthcare workflows, logistics, and specialized commercial operations with high annual customer retention
-- Regulatory data and accredited education: subscription compliance databases, procurement intelligence, and state-accredited continuing-education (CEU) or licensing-renewal software platforms
-- Specialty industrial valves: engineered safety, relief, control, and process valves specified into power, water, refining, chemical, and maritime installations
-- Process controls and sensors: custom pressure switches, flow and temperature instrumentation, analyzers, and calibration hardware with recurring replacement demand
-- Independent calibration and testing labs: ISO/IEC 17025 metrology, pressure, flow, electrical, and nondestructive testing labs with accredited procedures
-- Independent electrical testing: ANSI/NETA acceptance (ATS) and maintenance (MTS) testing for switchgear, circuit breakers, transformers, and protective relays, without general electrical contracting
-- Recurring compliance services: specialized inspection, engineering compliance, and recurring commercial tax or technical advisory work that clients renew every year
+- **Independent electrical testing:** ANSI/NETA acceptance (ATS) and maintenance (MTS) testing for switchgear, circuit breakers, transformers, and protective relays, separate from general electrical contracting
+- **Calibration and testing labs:** ISO/IEC 17025 metrology, electrical, pressure, and dimensional calibration labs with accredited procedures and scheduled recertification cycles
+- **Recurring industrial and commercial services:** Regional inspection, compliance testing, and equipment maintenance routes that commercial and institutional clients renew each year
+- **Vertical B2B software:** Systems of record and compliance databases with annual customer renewals
 
-## What makes a strong business
+## Business profile
 
-We look for owner-operated businesses where customers renew year after year for mission-critical software, regulatory data, specified replacement parts, accredited calibration, scheduled outages, or mandatory compliance across utilities, manufacturers, laboratories, hospitals, and commercial operators.
+- **Independent U.S. ownership:** Owner-operated or family-owned companies based in the United States, outside large roll-up chains
+- **Proven repeat demand:** Customers who return on scheduled maintenance cycles, mandatory recertification rules, or annual software renewals
+- **Operational continuity:** Experienced technicians, engineers, or managers who run daily delivery, quoting, and quality sign-off alongside the owner
+- **Steady cash flow:** Established operating history with consistent profitability and clear financial records
 
-In diligence we look at how work actually runs beneath the surface: customer retention cohorts, software architecture and support workflows, what is specified by name or technical standard, which work the team executes with its own code, tooling, and calibrated instruments, and how orders or renewals get quoted and delivered.
+## How we evaluate a business
 
-## After a purchase
+Before discussing price or structure, we look closely at how work runs day to day: why customers call back, how quotes and schedules move through the shop or office, which procedures require accreditation or formal sign-off, and how the business holds up in a slow year.
 
-Our goal is to acquire one strong business first and compound patiently from there. Keeping experienced engineers, support staff, and technicians, holding a strict quality bar, and investing directly in product modernization, tooling, accreditation, and internal automation matter far more than financial engineering.
+Our goal is to acquire and run one business well. We focus on keeping experienced technicians, engineers, and support staff, maintaining safety and accreditation standards, and funding necessary equipment and training.
 
 [Information for business owners](/owners/)
 
-[Open roles in Davis](/interns/)
+[Contact us](/contact/)

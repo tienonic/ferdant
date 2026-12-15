@@ -1,27 +1,21 @@
 {
   "name": "Ferdant",
   "descriptor": "Acquisition search",
-  "tagline": "Independent software and industrial businesses",
-  "description": "Ferdant is looking to buy and operate established, independent U.S. businesses across vertical B2B software, regulatory data and compliance platforms, specialty valves, process instrumentation, calibration labs, and independent electrical testing.",
+  "tagline": "Independent industrial and software businesses",
+  "description": "Ferdant searches nationwide from Davis, California to buy and operate an independent U.S. testing, calibration, recurring service, or B2B software business.",
   "place": "Davis, California",
   "url": "https://ferdant.com",
   "contact_email": "hi@ferdant.com",
   "area_served": "United States",
   "knows_about": [
-    "Vertical B2B software",
-    "Mission-critical systems of record",
-    "Regulatory data and compliance platforms",
-    "Accredited continuing education (CEU) software",
-    "Specialty industrial valves",
-    "Process controls and industrial sensors",
-    "ISO 17025 calibration labs",
-    "Independent electrical testing (ANSI/NETA)",
-    "Switchgear and protective relay testing",
-    "Recurring industrial compliance services"
+    "Small business acquisition search",
+    "Independent electrical testing services",
+    "Calibration laboratories",
+    "Recurring industrial and commercial compliance services",
+    "Vertical B2B software"
   ],
-  "form_access_key": "b4564178-17fd-4259-b334-4ff482b7d0da",
-  "intern_pay": "$20 to $24 an hour",
-  "builder_pay": "$24 to $30 an hour",
+  "hiring_open": false,
+  "form_access_key": "",
   "year": "2026",
   "nav": [
     [
@@ -33,8 +27,8 @@
       "/owners/"
     ],
     [
-      "Careers",
-      "/careers/"
+      "Contact",
+      "/contact/"
     ]
   ],
   "photos": {
@@ -43,29 +37,22 @@
   },
   "social_photo": "valley",
   "redirects": {
-    "/careers/business-development/": "/interns/#deal-operations",
-    "/careers/acquisitions-analyst/": "/interns/#deal-operations",
-    "/careers/engineering-intern/": "/interns/#power-systems",
-    "/careers/ai-automation/": "/interns/#applied-systems",
-    "/careers/operating-partner/": "/interns/#open-role",
-    "/careers/technical-advisor/": "/interns/#power-systems"
+    "/careers/business-development/": "/careers/",
+    "/careers/acquisitions-analyst/": "/careers/",
+    "/careers/engineering-intern/": "/careers/",
+    "/careers/ai-automation/": "/careers/",
+    "/careers/operating-partner/": "/careers/",
+    "/careers/technical-advisor/": "/careers/"
   },
-  "subnav": {
-    "/careers/": [
-      [
-        "Open roles",
-        "/interns/"
-      ]
-    ]
-  },
+  "subnav": {},
   "footer": [
     [
       "Contact",
       "/contact/"
     ],
     [
-      "Open roles",
-      "/interns/"
+      "Careers",
+      "/careers/"
     ],
     [
       "Privacy",

@@ -1,33 +1,35 @@
 title: {{name}} · {{tagline}}
-description: {{name}} is looking to buy and operate an established, independent U.S. business across vertical B2B software, regulatory data platforms, specialty valves, process controls, calibration labs, independent electrical testing, and compliance services.
+description: {{name}} searches nationwide from {{place}} to buy and operate an independent U.S. testing, calibration, recurring service, or B2B software business.
 hero_title: {{tagline}}
-hero_text: {{name}} is looking to buy and operate an established, independent U.S. software or industrial business for the long term.
+hero_text: {{name}} searches nationwide to buy and operate one established, independent U.S. business for the long term.
 image: valley
 hero: full
 ---
 !links
 - What we look for | /what-we-do/
 - For business owners | /owners/
-- Open roles | /interns/
+- Get in touch | /contact/
 
-## Where we focus
+## Based in California, searching nationwide
 
 !map
 
-We are looking to buy and operate established, independent businesses in the United States with recurring demand, real technical or regulatory standards, and steady cash flow. Our search spans entrenched vertical B2B software, regulatory data and accredited continuing-education platforms, specialty industrial valves, process controls and sensors, ISO 17025 calibration labs, independent electrical testing firms, and recurring compliance services.
+{{name}} searches nationwide from {{place}} for an established, independent U.S. business with steady cash flow, repeat customers, and clear technical or regulatory standards.
 
-Based in {{place}}, we focus first on California and Texas for physical operations and look nationwide for durable software and industrial businesses.
+Our focus covers independent electrical testing, ISO/IEC 17025 calibration labs, recurring industrial and commercial compliance services, and vertical B2B software.
 
-## How we think about ownership
+## How we approach ownership
 
-A durable business runs on reputation, skilled engineers and technicians, and customers who stay year after year because critical software, equipment, or compliance cannot fail. When we buy a company, we keep its name, its people, and its customer relationships intact while putting our own energy into daily operations, software modernization, and long-term growth.
+Our goal is to buy and run one strong company for the long term. We plan to keep the company's name, staff, and customer relationships intact, learn daily operations firsthand, and put operating cash back into equipment, training, and accreditation.
 
 [Information for business owners](/owners/)
 
 [What we look for](/what-we-do/)
 
-## Working with us
+## Start a conversation
 
-Our own software handles routine sourcing and desk research. We hire a small crew in {{city}} and Northern California for owner outreach, technical and software diligence, and internal systems, with a direct path into full-time operating or engineering leadership after close.
+Whether you are considering a sale now, planning an eventual sale over the next few years, or introducing a retiring owner, we reply directly and keep every conversation confidential.
 
-[See open roles](/interns/)
+Email [{{contact_email}}](mailto:{{contact_email}}) with your location and a short note on what the business does.
+
+[Contact us](/contact/)

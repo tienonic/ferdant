@@ -1,24 +1,28 @@
 title: For business owners
-description: Talk privately with {{name}} about selling an independent U.S. vertical software, compliance data, industrial, manufacturing, calibration, or electrical testing business.
+description: Confidential conversations with {{name}} about selling an independent U.S. testing, calibration, recurring service, or vertical B2B software business.
 hero_title: For business owners
-hero_text: Thinking about selling now or in the next few years? Email [{{contact_email}}](mailto:{{contact_email}}) with your location and what your company builds or handles.
+hero_text: Thinking about selling now or in the next few years? Email [{{contact_email}}](mailto:{{contact_email}}) with your location and what your company does.
 image: power
 ---
-## Direct, private conversations
+## Direct, confidential conversations
 
-We are buyers looking for an established, independent software or industrial business to own and operate ourselves. Every conversation stays confidential, and you do not need a broker packet or formal valuation to write to us.
+{{name}} is searching for one established, independent U.S. business to own and operate long term. Every conversation stays confidential, and you do not need a broker book or formal valuation to write to us.
 
-If you built a loyal base of commercial, utility, laboratory, or industrial customers over many years, we care about preserving what works: your people, your company's name, and the product quality or technical standards customers depend on.
+We seek a full sale and can arrange a defined period of transition support after closing. In every conversation, we focus on keeping your staff, your company name, and your service standards intact.
 
-## What we talk through first
+## What the first conversation covers
 
-- Which software subscriptions, recurring services, products, or tests drive most of your revenue
-- How software releases, customer support, quotes, or field jobs run day to day
-- What matters most to you for your team and customers after a sale
-- Our financing, clean deal structure, and how long you want to stay involved during handoff
+- Which tests, service routes, or software products bring customers back each year
+- Who runs daily operations, quoting, and technical sign-off today, and how the staff operates when you step away
+- What you want a successor to protect for your employees and long-standing customers
+- Your preferred timeline, possible purchase structures, and the transition support you want to provide after closing
 
-## Getting in touch
+## How a process moves forward
 
-Send a short note to [{{contact_email}}](mailto:{{contact_email}}) with your city or state and a line on what your company builds, tests, or services. Even if retirement or a transition is still a year or two away, talking early gives both sides time to see whether a handoff makes sense.
+1. **Introductory note and call.** Send a short email to [{{contact_email}}](mailto:{{contact_email}}) with your city or state and a line on what your company tests, services, or builds. We reply directly and schedule a brief private call.
+2. **Mutual fit and confidentiality.** If both sides see a fit, we sign a mutual nondisclosure agreement before reviewing financial statements, customer history, or operating records.
+3. **Next steps and clear answer.** If initial records confirm a fit, we discuss whether an on-site visit makes sense. If the fit is not right, we say so promptly.
 
 [See what we look for](/what-we-do/)
+
+[Contact us](/contact/)

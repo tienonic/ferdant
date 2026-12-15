@@ -2,6 +2,10 @@
 
 Read this before changing the interface. It replaces the November 10 location-first direction, which stays in Git under `guides-site-20261110`.
 
+## December 15: nationwide search and paused hiring
+
+The site presents a nationwide U.S. acquisition search across independent electrical testing, calibration labs, recurring industrial and commercial services, and vertical B2B software. Primary navigation focuses on `What we do`, `For owners`, and `Contact`, with `Careers` in the footer. Active hiring and internships are closed (`hiring_open: false`, `form_access_key` empty, no live application form, `/interns/` and `/interns/thanks/` marked `noindex`, and old `/careers/*` paths redirected to `/careers/`). Visual rules below remain unchanged.
+
 ## November 25: the holding company site
 
 The site describes the search for a first electrical testing or repair shop and lists paid roles across deal operations, power systems diligence, and applied engineering. It keeps the Ferdant manner and uses a restrained photographic hero.
@@ -22,15 +26,15 @@ The wordmark is lowercase `ferdant.` in Newsreader: white over the hero, ink wit
 | Hairline | Ink at 13% opacity |
 | Accent (links, button, tint) | Pine `#1F4A33` |
 
-Pine is the only accent. Below the hero: paper ground, generous whitespace and hairlines, square or 2px corners, underlined text links without arrows. No card grids, pills, shadows, or extra gradients. The one native `<select>` on the site is the role picker on the Web3Forms application form at `/interns/#apply`. Filled buttons stay minimal: the hero apply button and form submit button on `/interns/`. There is no JavaScript.
+Pine is the only accent. Below the hero: paper ground, generous whitespace and hairlines, square or 2px corners, underlined text links without arrows. No card grids, pills, shadows, or extra gradients. When hiring is active, the one native `<select>` on the site is the role picker on the Web3Forms application form at `/interns/#apply`, and filled buttons stay minimal (hero apply and submit). While hiring is closed, no forms or filled buttons render. There is no JavaScript.
 
 ### Sections
 
-On wide screens a section's heading (and optional hairline-divided `!meta` rows for role pay, base, and growth track) sits in the left column and its text in the right, with a hairline between sections. On phones they stack in natural reading order. Lists are rows divided by hairlines. The home and roles pages start with a row of plain links under the hero. All open roles live on one page, `/interns/`, each with its own anchor (`#deal-operations`, `#power-systems`, `#applied-systems`, `#open-role`), so one link can be shared; old `/careers/*` addresses redirect there.
+On wide screens a section's heading (and optional hairline-divided `!meta` rows when roles are active) sits in the left column and its text in the right, with a hairline between sections. On phones they stack in natural reading order. Lists are rows divided by hairlines. The home page starts with a row of plain links under the hero. While hiring is closed, `/interns/` carries a `noindex` status notice and old `/careers/*` addresses redirect to `/careers/`.
 
 ### California
 
-The home page's "Where we are" and the Contact page show a static California outline with faint county lines and one pine dot for Davis. It is drawn from U.S. Census TIGERweb county boundaries (public domain) and has no interaction.
+The home page's "Based in California, searching nationwide" section and the Contact page show a static California outline with faint county lines and one pine dot for Davis. It is drawn from U.S. Census TIGERweb county boundaries (public domain) and has no interaction.
 
 ### Checks
 

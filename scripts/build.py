@@ -17,7 +17,7 @@ def site_values():
     c = json.loads((CONTENT / 'site.json').read_text(encoding='utf-8'))
     c['city'] = c['place'].split(',')[0]
     c['wordmark'] = c['name'].lower()
-    c['has_form'] = bool(c.get('form_access_key'))
+    c['has_form'] = bool(c.get('form_access_key')) and bool(c.get('hiring_open', False))
     return c
 
 
@@ -274,7 +274,7 @@ def page(p, body):
     full_title = title if path == '/' else f'{title} · {C["name"]}'
     robots = 'noindex,follow' if args.mode == 'preview' or p.get('noindex') else 'index,follow'
     canonical = C['url'] + path
-    social = C['url'] + '/assets/img/social.png?v=4'
+    social = C['url'] + '/assets/img/social.png?v=5'
     site_id = C['url'] + '/#website'
     org_id = C['url'] + '/#organization'
     schema = [
